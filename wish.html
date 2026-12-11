@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5ee">
+  <meta name="description" content="A tiny cat party for your birthday and monthsary.">
+  <title>Make a little wish · Tiny Party</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="app.js?v=6" defer></script>
+  <script src="wish.js?v=6" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand back" href="./index.html" aria-label="Dashi, back to the party"><span class="daisy" aria-hidden="true"><span class="daisy-center"></span></span> Dashi</a>
+    <div class="tools">
+      <button id="install" class="pill" hidden>Install</button>
+    </div>
+  </header>
+  <main class="wish-page">
+    <section class="wish" id="wish" aria-labelledby="wish-title">
+      <div>
+        <h2 id="wish-title">Make a little wish</h2>
+        <p id="wish-instructions" hidden>Make a wish, then tap the cake.</p>
+        <blockquote id="quote" hidden tabindex="-1">Happy Birthday loveee, unta matuman imong wishes &lt;3 more birthdays to come and more years to count together, I love you so much!</blockquote>
+        <button id="reset" class="cta" type="button">Light the candles <span aria-hidden="true">✦</span></button>
+      </div>
+      <div class="cake-scene">
+        <button id="cake" aria-label="Candles unlit" disabled>
+          <span class="cake-model" aria-hidden="true">
+            <span class="plate"></span>
+            <span class="cake-base"><span class="cake-trim">♥ ♥ ♥</span></span>
+            <span class="cake-top"></span>
+            <span class="candle candle-left"><span class="flame"></span><span class="smoke"></span></span>
+            <span class="candle candle-center"><span class="flame"></span><span class="smoke"></span></span>
+            <span class="candle candle-right"><span class="flame"></span><span class="smoke"></span></span>
+          </span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <footer>Made with love &copy; Yummy Fran</footer>
+  <div id="confetti" aria-hidden="true"></div>
+</body>
+</html>
